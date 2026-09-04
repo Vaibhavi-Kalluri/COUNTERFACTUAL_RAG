@@ -1,0 +1,6 @@
+Stage,Count
+Initial examples,150
+Excluded during conservative validation,37
+Remaining after validation,113
+Duplicate groups removed,5
+Final benchmark,108

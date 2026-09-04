@@ -1,0 +1,10 @@
+Component,Result
+Original evidence,"Increased incidence and mortality can be attributed to barriers such as lower screening rates, less use of diagnostic testing, decreased access to healthcare, cultural beliefs, and lack of education regarding healthcare practices and preventable disease."
+Expected original relation,decreased
+Model original prediction,decreased
+Counterfactual evidence,"Increased incidence and mortality can be attributed to barriers such as lower screening rates, less use of diagnostic testing, increased access to healthcare, cultural beliefs, and lack of education regarding healthcare practices and preventable disease."
+Expected counterfactual relation,increased
+Model counterfactual prediction,increased
+Context changed,True
+Context ignored,False
+Counterfactual faithful,True

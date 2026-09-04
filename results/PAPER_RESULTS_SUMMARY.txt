@@ -1,0 +1,43 @@
+
+============================================================
+COUNTERFACTUAL RAG — FINAL PAPER RESULTS
+============================================================
+
+DATASET / BENCHMARK
+-------------------
+Initial examples:                         150
+Excluded during conservative validation:  37
+After validation:                         113
+Duplicate groups identified:              5
+Final benchmark:                          108
+
+EVALUATION
+----------
+Final evaluated examples:                 108
+
+MAIN RESULTS
+------------
+Original Accuracy:                        61.11%
+Counterfactual Accuracy:                  69.44%
+Context Sensitivity:                      96.30%
+Context Ignorance Rate:                   0.00%
+Counterfactual Faithfulness:              60.19%
+
+COUNTS
+------
+Original correct:                         66/108
+Original incorrect:                       42/108
+
+Counterfactual correct:                   75/108
+Counterfactual incorrect:                 33/108
+
+Context changes detected:                 104/108
+Context ignored:                          0/108
+
+Counterfactual faithful:                  65/108
+
+ACCURACY DIFFERENCE
+-------------------
+Counterfactual - Original:                8.33 percentage points
+
+============================================================

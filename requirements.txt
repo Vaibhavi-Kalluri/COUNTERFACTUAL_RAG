@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+notebook
+transformers==4.41.2
+accelerate==0.31.0
+bitsandbytes
+huggingface_hub==0.23.4
+torch
+datasets

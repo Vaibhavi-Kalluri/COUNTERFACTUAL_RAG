@@ -1,0 +1,6 @@
+Metric,Positive_Count,Total,Percentage
+Original Accuracy,66,108,61.111111111111114
+Counterfactual Accuracy,75,108,69.44444444444444
+Context Sensitivity,104,108,96.29629629629629
+Context Ignorance,0,108,0.0
+Counterfactual Faithfulness,65,108,60.18518518518518

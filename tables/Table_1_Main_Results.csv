@@ -1,0 +1,6 @@
+Metric,Value,Percentage
+Original Accuracy,0.6111111111111112,61.111111111111114
+Counterfactual Accuracy,0.6944444444444444,69.44444444444444
+Context Sensitivity,0.9629629629629629,96.29629629629629
+Context Ignorance Rate,0.0,0.0
+Counterfactual Faithfulness,0.6018518518518519,60.18518518518518
